@@ -26,6 +26,7 @@
 [![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge&labelColor=1a1a2e)](./LICENSE)
 [![DIO](https://img.shields.io/badge/DIO-Desafio-FF5722?style=for-the-badge&labelColor=1a1a2e)](https://www.dio.me/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Elite-blueviolet?style=for-the-badge&labelColor=1a1a2e)](https://github.com/matheusflorindo32)
+[![Vercel](https://img.shields.io/badge/Vercel-Deploy%20Online-000000?style=for-the-badge&logo=vercel&labelColor=1a1a2e)](https://pokedex-elite-dio.vercel.app/)
 
 <br>
 
@@ -644,7 +645,11 @@ npm run lint
 
 ## 📦 Deploy
 
-### 🌐 Vercel (Recomendado)
+### 🌐 Produção
+
+**Acesse a Pokédex Elite online:** 👉 [https://pokedex-elite-dio.vercel.app/](https://pokedex-elite-dio.vercel.app/)
+
+### 🚀 Vercel (Recomendado)
 
 ```bash
 # Instale o CLI
