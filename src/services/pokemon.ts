@@ -18,7 +18,7 @@ export class PokemonService {
           url: pokemon.url,
           id,
           image: `https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/${id}.png`,
-          types: details.types.map((t: { type: { name: string } }) => t.type.name)
+          types: details.types.map(t => t.name)
         }
       })
     )
