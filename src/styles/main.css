@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    @apply bg-pokemon-light text-pokemon-text antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-bold tracking-tight;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply px-6 py-3 bg-pokemon-blue text-white font-bold rounded-xl hover:bg-blue-700 transition-colors shadow-lg;
+  }
+
+  .btn-secondary {
+    @apply px-6 py-3 bg-white text-pokemon-blue font-bold rounded-xl border-2 border-pokemon-blue hover:bg-blue-50 transition-colors;
+  }
+
+  .card {
+    @apply bg-white rounded-2xl shadow-card border border-pokemon-border hover:shadow-card-hover transition-shadow;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
