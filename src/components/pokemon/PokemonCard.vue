@@ -7,7 +7,7 @@ interface Props {
   pokemon: PokemonListItem
 }
 
-const props = defineProps<Props>()
+defineProps<Props>()
 const favorites = useFavoritesStore()
 
 const formatId = (id: number): string => {

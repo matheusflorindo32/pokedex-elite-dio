@@ -30,10 +30,6 @@ const getStatLabel = (name: string): string => {
   }
   return labels[name] || name
 }
-
-const getMaxValue = (value: number): number => {
-  return Math.max(value, 100)
-}
 </script>
 
 <template>
