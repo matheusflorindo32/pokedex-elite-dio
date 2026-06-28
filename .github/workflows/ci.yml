@@ -17,7 +17,9 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: '22'
+          # Node 24 é o padrão nos runners do GitHub Actions atualmente
+          # O warning sobre Node 20 é das actions checkout/setup-node internamente
+          node-version: '24'
           cache: 'npm'
 
       - name: Install dependencies
